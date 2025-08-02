@@ -9,3 +9,6 @@ i live in karnal
 
 
 scanf("enter two numbers")
+
+
+printf("%d",a)
