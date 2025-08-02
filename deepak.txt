@@ -6,3 +6,6 @@ i am teaching at PIET.
 
 
 i live in karnal 
+
+
+scanf("enter two numbers")
